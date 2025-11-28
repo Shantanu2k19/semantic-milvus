@@ -1,0 +1,5 @@
+Python is a powerful programming language for data science.
+Machine learning enables predictive analytics.
+Natural Language Processing helps computers understand human text.
+Milvus is an open-source vector database.
+Sentence Transformers can generate semantic embeddings.
